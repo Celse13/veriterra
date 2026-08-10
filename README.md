@@ -8,11 +8,6 @@ VeriTerra is a digital land marketplace built for Rwanda's growing property mark
 
 **Live demo:** https://veriterra.vercel.app
 
-## Screenshot
-
-<!-- TODO: add a screenshot of the landing page -->
-![VeriTerra landing page](./public/screenshot.png)
-
 ## Tech stack
 
 | Concern | Tool |
